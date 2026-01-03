@@ -10,4 +10,4 @@ server_script {
     -- 'server/utils.js',
 }
 
-shared_script 'server/utils.js'
+-- shared_script 'server/utils.js'
