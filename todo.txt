@@ -1,1 +1,1 @@
-does fiveM supports more then one js file for server/client
++does fiveM supports more then one js file for server/client

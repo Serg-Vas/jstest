@@ -19,3 +19,4 @@ onNet('example:helloServer', () => {
     // Send response back to the same player
     emitNet('example:helloClient', src, 'Hello JS client from server!');
 });
+console.log(Utils.greet('jstest with globalthis'));
